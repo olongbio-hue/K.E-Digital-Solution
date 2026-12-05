@@ -13,11 +13,13 @@ import {
   StudioWork,
 } from '../types/platform.ts';
 
-export const HERO_IMAGE_URL = '/src/assets/images/hero_ke_digital_hub_1796439895875.jpg';
+export const HERO_IMAGE_URL = '/src/assets/images/hero_ai_digital_hub_1796468321627.jpg';
 export const FOUNDER_IMAGE_URL = '/src/assets/images/founder_cikgu_fed_1796439896492.jpg';
-export const PRODUCT_KIT_IMAGE_URL = '/src/assets/images/product_ai_educator_kit_1796439896464.jpg';
-export const APP_PREVIEW_IMAGE_URL = '/src/assets/images/app_teachly_omr_preview_1796439897732.jpg';
-export const STUDIO_SHOWCASE_IMAGE_URL = '/src/assets/images/studio_creative_showcase_1796439898572.jpg';
+export const PRODUCT_KIT_IMAGE_URL = '/src/assets/images/product_ai_educator_kit_1796468322490.jpg';
+export const APP_PREVIEW_IMAGE_URL = '/src/assets/images/app_ai_omr_workspace_1796468322583.jpg';
+export const PROMPT_VAULT_IMAGE_URL = '/src/assets/images/prompt_vault_ai_engine_1796468322969.jpg';
+export const BUSINESS_KIT_IMAGE_URL = '/src/assets/images/business_automation_ai_kit_1796468323514.jpg';
+export const STUDIO_SHOWCASE_IMAGE_URL = '/src/assets/images/studio_ai_creative_lab_1796468324732.jpg';
 
 export const DEMO_SITE_SETTINGS: SiteSettings = {
   businessName: 'K.E Digital Solutions',
@@ -145,7 +147,7 @@ export const DEMO_PRODUCTS: Product[] = [
       'Hentikan hasil AI yang kedengaran janggal atau terlalu kebaratan. Arkib prompt ini menerapkan laras bahasa Malaysia, format Surat Rasmi, hebahan mesyuarat PIBG, dan rangka penulisan perniagaan tempatan.',
     priceMyr: 59,
     tags: ['Prompt AI', 'Surat Rasmi', 'Dwibahasa'],
-    previewImageUrl: PRODUCT_KIT_IMAGE_URL,
+    previewImageUrl: PROMPT_VAULT_IMAGE_URL,
     isFeatured: true,
     isBestseller: false,
     isActive: true,
@@ -174,7 +176,7 @@ export const DEMO_PRODUCTS: Product[] = [
     priceMyr: 149,
     compareAtPriceMyr: 199,
     tags: ['Kit PKS', 'Kewangan MYR', 'SOP'],
-    previewImageUrl: APP_PREVIEW_IMAGE_URL,
+    previewImageUrl: BUSINESS_KIT_IMAGE_URL,
     isFeatured: false,
     isBestseller: true,
     isActive: true,
@@ -310,7 +312,7 @@ export const DEMO_APPLICATIONS: AiApplication[] = [
       'Slot grid gambar aktiviti dengan cadangan kapsyen automatik',
       'Eksport DOCX dan PDF kemas sedia untuk penghantaran ke PPD atau JPN',
     ],
-    previewImageUrl: APP_PREVIEW_IMAGE_URL,
+    previewImageUrl: BUSINESS_KIT_IMAGE_URL,
     monthlyPriceMyr: 45,
     annualPriceMyr: 450,
     hasFreeTrial: true,
@@ -356,7 +358,7 @@ export const DEMO_APPLICATIONS: AiApplication[] = [
       'Penyelarasan tahap kesukaran mengikut subjek dan tahun pengajian',
       'Mod lembaran kerja dan skema jawapan boleh cetak untuk kelas luar talian',
     ],
-    previewImageUrl: PRODUCT_KIT_IMAGE_URL,
+    previewImageUrl: PROMPT_VAULT_IMAGE_URL,
     monthlyPriceMyr: 35,
     annualPriceMyr: 350,
     hasFreeTrial: true,
@@ -582,7 +584,7 @@ export const DEMO_STUDIO_WORKS: StudioWork[] = [
     discipline: 'Social Media',
     clientContext: 'Pelancaran Kohort Vibe Coding (Sampel)',
     deliverableFormat: '12 Templat Story & Suapan Bermodul',
-    previewImageUrl: PRODUCT_KIT_IMAGE_URL,
+    previewImageUrl: PROMPT_VAULT_IMAGE_URL,
     isDemoData: true,
   },
 ];

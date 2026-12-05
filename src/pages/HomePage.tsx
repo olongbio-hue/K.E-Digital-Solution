@@ -21,10 +21,12 @@ import {
 import { useHub } from '../context/HubContext.tsx';
 import {
   APP_PREVIEW_IMAGE_URL,
+  BUSINESS_KIT_IMAGE_URL,
   DEMO_CORPORATE_PACKAGES,
   FOUNDER_IMAGE_URL,
   HERO_IMAGE_URL,
   PRODUCT_KIT_IMAGE_URL,
+  PROMPT_VAULT_IMAGE_URL,
   STUDIO_SHOWCASE_IMAGE_URL,
 } from '../data/demoData.ts';
 import { VisualFallback } from '../components/VisualFallback.tsx';
@@ -47,17 +49,17 @@ const CATEGORY_VISUALS: Record<
     shortNote: 'Templat RPH & PBD',
   },
   'ai-prompts-templates': {
-    img: HERO_IMAGE_URL,
+    img: PROMPT_VAULT_IMAGE_URL,
     icon: Wand2,
     shortNote: 'Prompt Sedia Guna',
   },
   'business-digital-kits': {
-    img: STUDIO_SHOWCASE_IMAGE_URL,
+    img: BUSINESS_KIT_IMAGE_URL,
     icon: Briefcase,
     shortNote: 'SOP & CRM PKS',
   },
   'ai-creator-bundles': {
-    img: FOUNDER_IMAGE_URL,
+    img: STUDIO_SHOWCASE_IMAGE_URL,
     icon: Sparkles,
     shortNote: 'Kit Pencipta & Video',
   },
