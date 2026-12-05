@@ -1,0 +1,6 @@
+{
+  "name": "K.E Digital Solutions",
+  "description": "Memperkasa Pendidikan & Perniagaan Melalui Teknologi AI — Produk digital, aplikasi AI, Akademi AI, automasi korporat, dan studio kreatif oleh Cikgu Fed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
